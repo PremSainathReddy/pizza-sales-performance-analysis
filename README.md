@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🍕 Pizza Sales Performance Analysis — MySQL + Power BI
 
 > Turn raw pizza order records into clear answers: *What sells? When? How much? And what should we stop selling?*
@@ -228,7 +227,3 @@ B.Tech CSE, G. Pullaiah College of Engineering and Technology
 - LinkedIn: [thisdataguy](https://linkedin.com/in/thisdataguy)
 
 ⭐ If you found this project useful, consider giving it a star!
-=======
-# pizza-sales-performance-analysis
-End-to-end pizza sales performance analysis. Sales data stored in MySQL, analysed with SQL (aggregations, subqueries, date functions), and visualised in an interactive Power BI dashboard covering KPIs, monthly revenue trends, day-wise orders, category and size distribution, and best/worst-selling pizzas.
->>>>>>> 03b44245c9446dd7fa975125496df418f08826cd
