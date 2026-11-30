@@ -1,4 +1,4 @@
-# 🍕 Pizza Sales Performance Analysis — MySQL + Power BI
+#🍕 Pizza Sales Performance Analysis — MySQL + PowerBI
 
 > Turn raw pizza order records into clear answers: *What sells? When? How much? And what should we stop selling?*
 
